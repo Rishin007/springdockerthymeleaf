@@ -1,0 +1,12 @@
+p {
+    color: red;
+    font-style: italic;
+}
+
+body{
+    background-color: yellow;
+}
+
+table, th, td {
+    border: 1px solid red;
+}
